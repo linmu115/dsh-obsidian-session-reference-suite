@@ -156,3 +156,8 @@ node scripts/prepare-registry.mjs "D:/path/to/state/registry/plugins.yaml"
 ## 项目维护地图
 
 从[项目地图](docs/project/map.md)查当前能力、设计、接口与实现；验证记录独立保存。机器检索入口为 [project.yaml](docs/project/project.yaml)。资料改变时只维护相关条目，页面按需生成。
+
+
+## 许可协议
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。第三方代码、数据及其他素材沿用各自的许可条款。

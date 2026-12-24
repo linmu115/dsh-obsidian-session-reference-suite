@@ -3,7 +3,7 @@
   "version": "0.4.1-rc2.1",
   "description": "Private development, documentation and acceptance workspace for the standalone DSH Obsidian Bridge",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "test": "vitest run",
     "workspace:link": "node scripts/link-workspace.mjs",
